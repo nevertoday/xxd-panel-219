@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 219｜Doodle Travel Sketch with Pencil Accents: redraws a photo's subject as a loose black hand-drawn doodle sketch — wobbly, repeated, hesitant lines, dense hatching for hair, clothes, plants and shadow, slightly naive proportions — mostly black line on white with only two to four memorable colours from the photo dabbed in coloured pencil on clothes, faces, plants or key objects, a small subject with just a horizon, street or building outline as setting, generous white space and a few journal-style notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-219 or asks for travel-journal doodles, sketchbook line drawing with coloured-pencil accents from a photo.",
-  "short_description": "彩铅点染旅行手帐线稿：把照片画成黑色速写线稿，只用彩铅点几处颜色",
+  "short_description": "一抹鲜色速写·彩铅点染·英文短句卡：把照片画成黑色速写线稿，只用彩铅点几处颜色",
   "zh-CN": {
-    "name": "彩铅点染旅行手帐线稿",
+    "name": "一抹鲜色速写·彩铅点染·英文短句卡",
+    "old_name": "彩铅点染旅行手帐线稿",
+    "open": "画画不用把整张纸涂满。黑铅笔勾出抖动的边，彩铅挑亮色扫几笔，空处添句英文。",
+    "points": [
+      {
+        "title": "纸上还在哗哗冲水",
+        "text": "水槽里冲青苹果那张，水柱边撒着小黑圈和碎点。苹果四周也绕着短黑弧线。这些碎圈和短线往那一围，停住的纸面听着还在哗哗冲水。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "一团黑线托住白毛",
+        "text": "顶着四叶草的白猫那张，黑线轻重拉得很开。下巴压着密集排线，身子用断续细线轻轻带过。底下压得紧，四周留出纸底，猫身就显得又轻又蓬松。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "彩铅留给最新鲜的东西：苹果的青，四叶草的绿。水槽和猫身子都留黑线，那点颜色就格外水灵。画街边小店也管用，只给雨棚和咖啡杯上色，门窗用黑线带过。",
+    "trick_prompt": "米白纸手绘涂鸦，黑铅笔抖动线稿画主体，排线做阴影；挑2到4种色彩铅点染局部，留白配英文短句。",
+    "when": "带一两抹亮色的日常小景：摊开的书、洗的水果或草丛里的小花。",
     "tagline": "把照片画成一页旅行手帐里的黑色速写，只用彩铅点几处颜色。",
     "look": "照片主体被重新画成松散的黑色手绘线稿：线条抖动、重复描线、带着停顿，头发、衣物、植物和阴影用密集排线来表现，造型略稚拙，像旅行手帐里的随手速写。大部分是黑白线稿和留白，只挑照片里两到四种最有记忆点的颜色，用彩铅或淡色在衣服、脸、植物或关键物件上点一点。背景只留地平线、街道、建筑轮廓之类的必要暗示，主体小，留白多。留白里有几句像观察日记的小注记。",
     "traits": ["黑色速写线", "排线肌理", "彩铅点染", "旅行手帐", "大面积留白"],
