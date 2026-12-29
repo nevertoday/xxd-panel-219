@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 219｜Doodle Travel Sketch with Pencil Accents
+# XXD Panel 219｜Bright Sketch · Coloured-Pencil Accents · English Phrase Card
 
 **Turns a photo into a black ink travel-journal sketch with just a few touches of coloured pencil.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+You don't have to fill the whole page. Sketch a wobbly outline in black pencil, pick out a few bright spots with coloured pencil, and leave room for a short line in English.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The page still sounds like running water"><br><strong>The page still sounds like running water</strong><br>In the image of green apples being rinsed in a sink, little black rings and specks scatter beside the stream of water. Short black curves circle the apples too. With those little rings and short lines around the apples, the still page seems to keep rushing with water.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A nest of black lines holds the white fur"><br><strong>A nest of black lines holds the white fur</strong><br>In the image of the white cat with a four-leaf clover on its forehead, the black lines vary from bold to delicate. Dense hatching tucks under the chin; broken, fine lines barely trace the body. The dense strokes underneath, with the paper showing through around them, make the cat look light and fluffy.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Save coloured pencil for the brightest, freshest details: the green of an apple, the green of a four-leaf clover. Keep the sink and the cat's body in black lines, and those touches of colour look especially fresh. It works for a little shop on the street too: colour only the awning and coffee cup, and sketch the doors and windows in black.
+
+Copy this line:
+
+> Hand-drawn doodle on ivory paper, wobbly black-pencil linework for the subject, hatching for shadows; use 2 to 4 coloured-pencil accents, leaving white space and a short English phrase.
+
+**When to use it:** Everyday little scenes with a splash or two of bright colour: an open book, fruit being washed, or small flowers in the grass.
+
+**Formerly:** Doodle Travel Sketch with Pencil Accents<br>**Keywords:** Black sketch line · Hatching texture · Coloured-pencil accents · Travel journal · Wide white space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 219 prompt.
 
-- **What it looks like:** Your subject is redrawn as a loose black hand-drawn sketch: wobbly lines, repeated strokes and small pauses, with dense hatching for hair, clothes, plants and shadows, and slightly naive proportions, like a quick drawing in a travel journal. Most of it stays black line and white space; only two to four of the most memorable colours in the photo are dabbed on in coloured pencil or a pale wash, on clothing, a face, plants or a key object. The setting is reduced to what is needed, such as a horizon, a street or a building outline, with a small subject and plenty of white. A few short notes like an observation diary sit in the margins.
-- **Keywords:** Black sketch line · Hatching texture · Coloured-pencil accents · Travel journal · Wide white space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 219｜Doodle Travel Sketch with Pencil Accents: redraws a photo's subject as a loose black hand-drawn doodle sketch — wobbly, repeated, hesitant lines, dense hatching for hair, clothes, plants and shadow, slightly naive proportions — mostly black line on white with only two to four memorable colours from the photo dabbed in coloured pencil on clothes, faces, plants or key objects, a small subject with just a horizon, street or building outline as setting, generous white space and a few journal-style notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-219 or asks for travel-journal doodles, sketchbook line drawing with coloured-pencil accents from a photo.",
+  "skill_description": "XXD Panel 219｜Bright Sketch · Coloured-Pencil Accents · English Phrase Card: redraws a photo's subject as a loose black hand-drawn doodle sketch — wobbly, repeated, hesitant lines, dense hatching for hair, clothes, plants and shadow, slightly naive proportions — mostly black line on white with only two to four memorable colours from the photo dabbed in coloured pencil on clothes, faces, plants or key objects, a small subject with just a horizon, street or building outline as setting, generous white space and a few journal-style notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-219 or asks for travel-journal doodles, sketchbook line drawing with coloured-pencil accents from a photo. Formerly Doodle Travel Sketch with Pencil Accents.",
   "short_description": "一抹鲜色速写·彩铅点染·英文短句卡：把照片画成黑色速写线稿，只用彩铅点几处颜色",
   "zh-CN": {
     "name": "一抹鲜色速写·彩铅点染·英文短句卡",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Doodle Travel Sketch with Pencil Accents",
+    "name": "Bright Sketch · Coloured-Pencil Accents · English Phrase Card",
+    "old_name": "Doodle Travel Sketch with Pencil Accents",
+    "open": "You don't have to fill the whole page. Sketch a wobbly outline in black pencil, pick out a few bright spots with coloured pencil, and leave room for a short line in English.",
+    "points": [
+      {
+        "title": "The page still sounds like running water",
+        "text": "In the image of green apples being rinsed in a sink, little black rings and specks scatter beside the stream of water. Short black curves circle the apples too. With those little rings and short lines around the apples, the still page seems to keep rushing with water.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "A nest of black lines holds the white fur",
+        "text": "In the image of the white cat with a four-leaf clover on its forehead, the black lines vary from bold to delicate. Dense hatching tucks under the chin; broken, fine lines barely trace the body. The dense strokes underneath, with the paper showing through around them, make the cat look light and fluffy.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Save coloured pencil for the brightest, freshest details: the green of an apple, the green of a four-leaf clover. Keep the sink and the cat's body in black lines, and those touches of colour look especially fresh. It works for a little shop on the street too: colour only the awning and coffee cup, and sketch the doors and windows in black.",
+    "trick_prompt": "Hand-drawn doodle on ivory paper, wobbly black-pencil linework for the subject, hatching for shadows; use 2 to 4 coloured-pencil accents, leaving white space and a short English phrase.",
+    "when": "Everyday little scenes with a splash or two of bright colour: an open book, fruit being washed, or small flowers in the grass.",
     "tagline": "Turns a photo into a black ink travel-journal sketch with just a few touches of coloured pencil.",
     "look": "Your subject is redrawn as a loose black hand-drawn sketch: wobbly lines, repeated strokes and small pauses, with dense hatching for hair, clothes, plants and shadows, and slightly naive proportions, like a quick drawing in a travel journal. Most of it stays black line and white space; only two to four of the most memorable colours in the photo are dabbed on in coloured pencil or a pale wash, on clothing, a face, plants or a key object. The setting is reduced to what is needed, such as a horizon, a street or a building outline, with a small subject and plenty of white. A few short notes like an observation diary sit in the margins.",
     "traits": ["Black sketch line", "Hatching texture", "Coloured-pencil accents", "Travel journal", "Wide white space"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "色鉛筆を添えた旅日記スケッチ",
-    "tagline": "写真を旅手帳の黒いペンスケッチにし、色鉛筆で数か所だけ色を差します。",
+    "name": "差し色スケッチ・色鉛筆の部分着彩・英語のひと言カード",
+    "old_name": "色鉛筆を添えた旅日記スケッチ",
+    "open": "絵は紙いっぱいに塗らなくて大丈夫です。黒鉛筆で揺れる線を描き、色鉛筆で明るい色を数筆さっとのせて、空いたところに英語をひと言添えます。",
+    "points": [
+      {
+        "title": "紙の上から水の音が聞こえる",
+        "text": "シンクで青りんごを洗っている絵では、水の流れのそばに小さな黒い輪と点が散っています。りんごのまわりにも短い黒い弧が描かれています。輪や線がぐるりと囲むことで、静かな紙面からも水の音が聞こえてきそうです。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "黒い線のかたまりが白い毛を支える",
+        "text": "4つ葉のクローバーをのせた白猫の絵では、黒い線の太さに大きな差があります。あごの下には密なハッチングを重ね、体は途切れ途切れの細い線でそっと描いています。下側をぎゅっと描き込み、まわりに紙の白を残すことで、猫の体が軽く、ふわっと見えます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "色鉛筆は、いちばんみずみずしく見せたいものに使います。青りんごの緑や4つ葉の緑です。シンクも猫の体も黒い線のままにすると、その色だけがいっそう引き立ちます。街角の小さなお店を描くときにも使えます。ひさしとコーヒーカップだけ色をつけ、ドアや窓は黒い線でさらっと描きます。",
+    "trick_prompt": "生成り色の紙に手描きの落書き。黒鉛筆の揺れる線で対象を描き、ハッチングで影をつける。2〜4色の色鉛筆で部分的に色をのせ、余白に英語の短い一文を添える。",
+    "when": "明るい色がひとつふたつ入った日常の小さな風景。開いた本、洗っている果物、草むらの小さな花などです。",
+    "tagline": "写真を旅の手帳に描いた黒いスケッチにし、色鉛筆で数か所だけ色を添えます。",
     "look": "主役をゆるい黒の手描き線画で描き直します。線は揺れ、なぞり直しや止まりが残り、髪、服、植物、影は細かいハッチングで表し、形は少し素朴で、旅手帳の走り描きのようです。大部分は黒い線と余白のままで、写真で印象的な色を二〜四色だけ選び、服、顔、植物、大事な物に色鉛筆や淡い色で少し差します。背景は地平線、通り、建物の輪郭など必要なものだけで、主役は小さく、余白は広く取ります。余白には観察日記のような短いメモが添えられます。",
-    "traits": ["黒いスケッチ線", "ハッチングの質感", "色鉛筆の差し色", "旅手帳", "広い余白"],
+    "traits": ["黒いスケッチ線", "ハッチングの質感", "色鉛筆の部分着彩", "旅の手帳", "広い余白"],
     "good": [
       "旅先や街角の一場面：カフェの人、海辺の散歩、古い街角、駅のホーム",
       "服や小物、植物など色を差せる人や物：麦わら帽子の人、花束、自転車",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "색연필 포인트 여행 스케치",
-    "tagline": "사진을 여행 다이어리 속 검은 펜 스케치로 그리고 색연필로 몇 군데만 색을 더합니다.",
+    "name": "선명한 색 스케치 · 색연필 포인트 채색 · 영어 문구 카드",
+    "old_name": "색연필 포인트 여행 스케치",
+    "open": "그림을 그릴 때 종이 전체를 색으로 채울 필요는 없어요. 검은 연필로 흔들리는 윤곽선을 그리고, 색연필로 밝은 색을 몇 번 쓱 얹은 뒤, 빈 곳에 영어 문구를 더해요.",
+    "points": [
+      {
+        "title": "종이 위에서 아직도 물소리가 들려요",
+        "text": "싱크대에서 초록 사과를 씻는 그림에는 물줄기 옆으로 작은 검은 원과 자잘한 점이 흩어져 있어요. 사과 둘레에도 짧은 검은 곡선을 그려 넣었어요. 이 작은 원과 선을 주변에 놓으니, 멈춰 있는 종이에서도 물이 쏴 하고 쏟아지는 듯해요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "검은 선이 흰 털을 받쳐요",
+        "text": "네잎클로버를 이마에 얹은 흰 고양이 그림은 검은 선의 굵기 차이가 커요. 턱 밑은 촘촘한 해칭으로 눌러 그리고, 몸통은 끊긴 가는 선으로 살짝만 짚었어요. 아래쪽은 빽빽하게 그리고 고양이 몸 둘레에는 종이 바탕을 남겨, 몸이 가볍고 폭신해 보여요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "색연필은 가장 싱싱해 보이는 것에만 써요. 사과의 초록빛과 네잎클로버의 초록빛처럼요. 싱크대와 고양이 몸은 검은 선으로 남겨 두면 그 색이 한층 생생해 보여요. 거리의 작은 가게를 그릴 때도 잘 통해요. 차양과 커피잔에만 색을 넣고 문과 창문은 검은 선으로 간단히 그려요.",
+    "trick_prompt": "우윳빛 종이에 손그림 낙서, 검은 연필의 흔들리는 선으로 주인공을 그리고 해칭으로 그림자 표현; 색연필 2~4가지로 일부만 포인트 채색, 여백에 짧은 영어 문구.",
+    "when": "밝은 색을 한두 군데 얹은 일상의 작은 풍경: 펼쳐 둔 책, 씻은 과일, 풀숲의 작은 꽃.",
+    "tagline": "사진을 여행 다이어리 한 페이지에 검은색 스케치로 그리고 색연필로 몇 군데만 색을 더해요.",
     "look": "주인공을 느슨한 검은 손그림 선화로 다시 그립니다. 선은 흔들리고 덧그린 자국과 멈춤이 남으며, 머리카락, 옷, 식물, 그림자는 촘촘한 해칭으로 표현하고 형태는 조금 서툴러 여행 다이어리의 즉석 스케치 같습니다. 대부분은 검은 선과 여백으로 두고, 사진에서 가장 기억에 남는 색 두세 가지에서 네 가지만 골라 옷, 얼굴, 식물, 중요한 사물에 색연필이나 옅은 색으로 살짝 칠합니다. 배경은 지평선, 거리, 건물 윤곽처럼 꼭 필요한 암시만 남기고, 주인공은 작게, 여백은 넓게 둡니다. 여백에는 관찰 일기 같은 짧은 메모가 들어갑니다.",
-    "traits": ["검은 스케치 선", "해칭 질감", "색연필 포인트", "여행 다이어리", "넓은 여백"],
+    "traits": ["검은색 스케치 선", "해칭 질감", "색연필 포인트 채색", "여행 다이어리", "넓은 여백"],
     "good": [
       "여행지와 거리의 한 장면: 카페 속 사람, 바닷가 산책, 오래된 골목 모퉁이, 기차역 승강장",
       "옷, 소품, 식물처럼 색을 더할 곳이 있는 사람과 사물: 밀짚모자를 쓴 사람, 꽃다발, 자전거",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رسوم يوميات سفر بلمسات أقلام ملونة",
-    "tagline": "يحوّل الصورة إلى رسم سريع بالحبر الأسود في دفتر سفر مع لمسات قليلة بالأقلام الملونة.",
+    "name": "اسكتش بلمسة زاهية · تلوين بأقلام خشبية · بطاقة عبارة إنجليزية",
+    "old_name": "رسوم يوميات سفر بلمسات أقلام ملونة",
+    "open": "لا تحتاج الرسمة إلى تلوين الورقة كلها. يرسم قلم رصاص أسود حوافّ مرتجفة، ثم تمرّ أقلام التلوين الخشبية ببضعة خطوط زاهية، وتُضاف عبارة قصيرة بالإنجليزية في المساحة الفارغة.",
+    "points": [
+      {
+        "title": "ما زال الماء يخرّ على الورق",
+        "text": "في صورة التفاح الأخضر الذي يُغسل في الحوض، تنتشر دوائر سوداء صغيرة ونقاط متناثرة بجانب الماء المتدفق. وتلتف حول التفاح أقواس سوداء قصيرة. حين تحيط به هذه الدوائر والخطوط، يبدو سطح الورقة الساكن كأن الماء ما زال يخرّ عليه.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "كتلة من الخطوط السوداء تسند الفرو الأبيض",
+        "text": "في صورة القطة البيضاء التي تعلو رأسها ورقة برسيم رباعية، تتفاوت سماكة الخطوط السوداء بوضوح. تحت الذقن تهشير متقارب، وعلى الجسم خطوط رفيعة متقطعة تمرّ بخفة. حين تشتد الخطوط أسفلها وتترك الورق مكشوفاً حولها، يبدو جسم القطة خفيفاً ومنفوشاً.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "احتفظ بأقلام التلوين الخشبية للأشياء الأشد نضارة: لون التفاح الأخضر، وخضرة البرسيم الرباعي. اترك الحوض وجسم القطة بخطوط سوداء، فتبدو تلك اللمسات الملونة أكثر صفاءً وحيوية. وتنجح الفكرة أيضاً في رسم متجر صغير على جانب الشارع: لوّن سقيفة الواجهة وكوب القهوة فقط، واكتفِ بخطوط سوداء للأبواب والنوافذ.",
+    "trick_prompt": "خربشات مرسومة يدوياً على ورق عاجي، خطوط مرتجفة بقلم رصاص أسود ترسم العنصر الرئيسي، وتهشير للظلال؛ تلوين جزئي بلمسات لونية باستخدام 2 إلى 4 ألوان من أقلام التلوين الخشبية، مع مساحات بيضاء وعبارة قصيرة بالإنجليزية.",
+    "when": "مشهد يومي صغير مع لمسة أو لمستين من لون زاهٍ: كتاب مفتوح، أو فاكهة تُغسل، أو زهرة صغيرة بين العشب.",
+    "tagline": "يحوّل الصورة إلى اسكتش أسود في صفحة من دفتر سفر، مع بضع لمسات لونية بأقلام التلوين الخشبية.",
     "look": "يُعاد رسم العنصر الرئيسي بخطوط يدوية سوداء حرّة: خطوط مرتعشة وضربات مكررة وتوقفات صغيرة، مع تظليل خطي كثيف للشعر والملابس والنباتات والظلال، ونِسب فيها شيء من البساطة، كأنه رسم سريع في دفتر رحلات. يبقى معظم الرسم خطوطاً سوداء وفراغاً أبيض، ولا يُختار إلا لونان إلى أربعة من أبرز ألوان الصورة توضع بالقلم الملون أو بطبقة خفيفة على الملابس أو الوجه أو النباتات أو شيء أساسي. ويُختزل المحيط إلى الضروري فقط، كخط أفق أو شارع أو حدود مبنى، مع عنصر صغير وفراغ واسع. وتظهر في الهوامش ملاحظات قصيرة كأنها من دفتر مشاهدات.",
-    "traits": ["خطوط رسم سوداء", "تظليل خطي", "لمسات أقلام ملونة", "دفتر سفر", "فراغ أبيض واسع"],
+    "traits": ["خطوط اسكتش سوداء", "ملمس التهشير", "لمسات لونية بأقلام التلوين الخشبية", "دفتر سفر", "مساحات بيضاء واسعة"],
     "good": [
       "لقطات من الرحلات والشوارع: شخص في مقهى، نزهة على البحر، ناصية شارع قديم، رصيف محطة",
       "أشخاص وأشياء فيها ملابس أو إكسسوارات أو نباتات يمكن تلوينها: شخص بقبعة قش، باقة زهور، دراجة",
